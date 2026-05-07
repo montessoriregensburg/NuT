@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "cat": "Gehirn",
+    "q": "Was ist das Gehirn:",
+    "a": "Das Gehirn ist das Steuerungszentrum des menschlichen Körpers. Es verarbeitet alle Sinneseindrücke, steuert Bewegungen und ermöglicht Denken, Lernen und Emotionen. Als zentrales Organ des Nervensystems besteht es aus Milliarden von Nervenzellen, die über elektrische und chemische Signale miteinander kommunizieren."
+  },
+  {
+    "id": 2,
+    "cat": "Gehirn",
+    "q": "Benenne die Teile des Gehirns:",
+    "a": "1. Zwischenhirn, 2. Balken, 3. Großhirn, 4. Kleinhirn, 5. Mittelhirn, 6. Nachhirn, 7. Rückenmark."
+  },
+  {
+    "id": 3,
+    "cat": "Gehirn",
+    "q": "Erläutere die Leistungen des Großhirns:",
+    "a": "Zuständig für bewusstes Denken, Lernen und Erinnern. Verarbeitet Sinneseindrücke (Sehen, Hören) und steuert willkürliche Bewegungen. Ermöglicht Sprache, Gefühle und Persönlichkeit."
+  },
+  {
+    "id": 4,
+    "cat": "Gehirn",
+    "q": "Beschreibe die Aufgaben des limbischen System:",
+    "a": "Das limbische System ist für die Verarbeitung von Gefühlen zuständig. Es spielt eine wichtige Rolle beim Gedächtnis, beim Lernen und bei der Motivation. Außerdem beeinflusst es Verhalten und steuert emotionale Reaktionen wie Angst oder Freude."
+  },
+  {
+    "id": 5,
+    "cat": "Gehirn",
+    "q": "Ordne den Gehirnteilen ihre jeweiligen Aufgaben zu:",
+    "a": "Großhirn: Denken, Sprache, Kreativität\nKleinhirn: Koordination, Erlernen von Bewegungsabläufen\nMittelhirn: Verschaltung von Sinnesorganen und Großhirn\nZwischenhirn: Steuerung lebenswichtiger Körperfunktionen, Gefühle\nNachhirn: Steuerung der Atmung und der Herztätigkeit"
+  },
+  {
+    "id": 6,
+    "cat": "Nervensystem",
+    "q": "Beschreibe, wie das Nervensystem Informationen weiterleitet. Benenne dabei auch die Teile der Nervenzelle:",
+    "a": "Sinneszellen nehmen Informationen in Form von Reizen auf und wandeln sie in elektrische Signale um. Die Signale gehen über auf die Nervenzellen. Über mehrere Nervenzellen hinweg gelangt so die Information von den Sinneszellen zum Gehirn. Die elektrischen Signale wandern dann von Schnürring zu Schnürring.\n\nTeile: Zellkern, Zellkörper, Hüllzelle, Axon, Schnürring, Dendrit, Neurit, Endknöpfchen (wenn verbunden: Synapse)."
+  },
+  {
+    "id": 7,
+    "cat": "Nervensystem",
+    "q": "Signalübertragung von einer Nervenzelle an eine Muskelzelle:",
+    "a": "Ein Nervenimpuls erreicht das Endknöpfchen und löst die Ausschüttung von Neurotransmittern aus. Diese gelangen durch den synaptischen Spalt zur Muskelzelle und binden an Rezeptoren. Dadurch entsteht ein elektrisches Signal in der Muskelzelle, das die Kontraktion auslöst."
+  },
+  {
+    "id": 8,
+    "cat": "Nervensystem",
+    "q": "Warum erreicht die menschliche Signalleitung eine Geschwindigkeit von über 130 m/s?",
+    "a": "Die schnellen Leitungsgeschwindigkeiten beim Menschen sind nur durch den besonderen Bau der Neuriten (Hüllzellen/Myelin) möglich, die eine saltatorische (springende) Erregungsleitung erlauben."
+  },
+  {
+    "id": 9,
+    "cat": "Krankheiten",
+    "q": "Beschreibe die Gemeinsamkeiten von Demenz und Parkinsonerkrankung. Beschreibe auch die Unterschiede:",
+    "a": "Gemeinsamkeiten: Krankheiten des Hirnes, oft bei älteren Menschen, unheilbar. \nUnterschiede: Demenz: Vergesslichkeit; Vergessen und Verwirrung sind frühe Anzeichen; Behandlung: Memantin. Parkinson: Körperliche Einschränkungen; Zittern, Steifheit; Behandlung: L-Dopa."
+  },
+  {
+    "id": 10,
+    "cat": "Hormone",
+    "q": "Vergleiche das Nervensystem mit dem Hormonsystem:",
+    "a": "Nervensystem: Elektrische Impulse über Nervenbahnen, extrem schnell. Hormonsystem: Chemische Signale (Hormone) über den Blutweg, deutlich langsamer, dafür weitreichender und effektiver für langfristige Steuerung."
+  },
+  {
+    "id": 11,
+    "cat": "Hormone",
+    "q": "Wie funktioniert die Steuerung und Regelung von Körperfunktionen durch Hormone?",
+    "a": "Hormone sind biochemische Signalstoffe (Botenstoffe), die von Drüsen ins Blut abgegeben werden. Sie wirken nach dem Schlüssel-Schloss Prinzip: Nur Zellen mit passenden Rezeptoren werden aktiviert."
+  },
+  {
+    "id": 12,
+    "cat": "Hormone",
+    "q": "In welchen Organen werden Hormone produziert? Beschreibe die Stellung der Hirnanhangsdrüse:",
+    "a": "Produktion in Hormondrüsen (Schilddrüse, Nebennieren, Bauchspeicheldrüse, Geschlechtsdrüsen). Die Hirnanhangdrüse (Hypophyse) ist die 'Steuerdrüse', da sie viele andere Hormondrüsen kontrolliert."
+  },
+  {
+    "id": 13,
+    "cat": "Hormone",
+    "q": "Nenne drei Hormone, Produktionsort und Wirkung:",
+    "a": "1. Adrenalin (Nebennierenmark): Stress/Gefahr, steigert Herzfrequenz. 2. Cortisol (Nebennierenrinde): Stresshormon, aktiviert Stoffwechsel. 3. Testosteron (Hoden): Männliche Geschlechtsmerkmale, Muskelaufbau."
+  },
+  {
+    "id": 14,
+    "cat": "Hormone",
+    "q": "Nenne die Hormone, die für die Reifung der Eizelle wichtig sind:",
+    "a": "FSH (Follikelreifung), LH (Eisprung), Östrogene (Schleimhautaufbau), Progesteron (Erhaltung der Schleimhaut)."
+  },
+  {
+    "id": 15,
+    "cat": "Zyklus",
+    "q": "Erläutere die einzelnen Abläufe des sog. Monatszyklus:",
+    "a": "Tag 1: Monatsblutung. Eizelle reift im Follikel, Schleimhaut baut sich neu auf. Eisprung: Eizelle gelangt in den Eileiter. Ohne Befruchtung löst sich die Schleimhaut nach ca. 2 Wochen wieder ab (neue Blutung)."
+  },
+  {
+    "id": 16,
+    "cat": "Stress",
+    "q": "Wann kann es zu einer akuten Stressreaktion im Körper kommen?",
+    "a": "Bei Sorgen, Angst, Leistungsdruck, Lärm oder Überlastung. Positiver Stress (Eustress) entsteht z.B. durch Verlieben oder eine Hochzeit."
+  },
+  {
+    "id": 17,
+    "cat": "Stress",
+    "q": "Nenne zwei Stresshormone und zwei Hormone zum Stressabbau:",
+    "a": "Stresshormone: Adrenalin, Cortisol. Stressabbau: Dopamin, Oxytocin, Serotonin, Endorphin."
+  },
+  {
+    "id": 18,
+    "cat": "Stress",
+    "q": "Beschreibe, wie eine Stressreaktion abläuft:",
+    "a": "Automatisch durch Sympathikus. Schnell: Nervensignal -> Nebenniere -> Adrenalin (Herzschlag hoch). Langsam: Hypothalamus -> Hypophyse -> Nebenniere -> Kortisol (Langzeitenergie)."
+  },
+  {
+    "id": 19,
+    "cat": "Stress",
+    "q": "Erläutere drei Möglichkeiten, Dauerstress abzumildern:",
+    "a": "1. Tempo reduzieren/Struktur, 2. Frische Luft, 3. Sport/Bewegung, 4. Weniger Bildschirmzeit, 5. Omega-3-Fettsäuren."
+  },
+  {
+    "id": 20,
+    "cat": "Genetik",
+    "q": "Beschreibe, wie Chromosomen in der Meiose neu kombiniert werden:",
+    "a": "1. Crossing-over: Stücke werden zwischen Chromosomenpaaren getauscht. 2. Zufällige Verteilung der mütterlichen und väterlichen Chromosomen auf die Keimzellen."
+  },
+  {
+    "id": 21,
+    "cat": "Genetik",
+    "q": "Erläutere die Bedeutung der Meiose:",
+    "a": "1. Halbierung des Chromosomensatzes (46 auf 23), damit bei Befruchtung wieder 46 entstehen. 2. Erzeugung genetischer Vielfalt durch Neumischung."
+  },
+  {
+    "id": 22,
+    "cat": "DNA",
+    "q": "Benenne die Bausteine der DNA:",
+    "a": "Basen (Adenin, Thymin, Guanin, Cytosin), Zuckermolekül (Desoxyribose) und Phosphorsäurerest."
+  },
+  {
+    "id": 23,
+    "cat": "DNA",
+    "q": "Die vier Basen sind komplementär zueinander. Erkläre ihren Aufbau:",
+    "a": "Adenin (A) paart immer mit Thymin (T), Guanin (G) immer mit Cytosin (C). Sie bilden die 'Sprossen' der DNA-Leiter."
+  },
+  {
+    "id": 24,
+    "cat": "DNA",
+    "q": "Erkläre den Vorgang der DNA-Replikation:",
+    "a": "DNA-Doppelstrang trennt sich -> freie Basen lagern sich komplementär an die Vorlagen an -> zwei identische DNA-Moleküle entstehen. Jede Tochterzelle erhält die gleiche Information."
+  },
+  {
+    "id": 25,
+    "cat": "Genetik",
+    "q": "Benenne die beiden Hauptschritte der Eiweißbildung:",
+    "a": "1. Transkription, 2. Translation."
+  },
+  {
+    "id": 26,
+    "cat": "Genetik",
+    "q": "Was bezeichnet man als genetischen Code? Warum?",
+    "a": "Die Abfolge von 3 Basen (Codon) verschlüsselt eine bestimmte Aminosäure. Es ist eine universelle Bauanleitung für Proteine."
+  },
+  {
+    "id": 27,
+    "cat": "Klonen",
+    "q": "Erkläre den Begriff Klon mit eigenen Worten:",
+    "a": "Ein Klon ist eine genetisch identische Kopie eines Lebewesens, die durch ungeschlechtliche Vermehrung entsteht."
+  },
+  {
+    "id": 28,
+    "cat": "Klonen",
+    "q": "Nenne zwei Beispiele für natürliche Klone bei Pflanzen:",
+    "a": "Erdbeerausläufer und Kartoffelknollen."
+  },
+  {
+    "id": 29,
+    "cat": "Klonen",
+    "q": "Beschreibe die Methode des Klonens bei Nutztieren (Splitting):",
+    "a": "Embryo wird im Labor in Einzelzellen geteilt -> Zellen entwickeln sich zu neuen Embryonen -> Einsetzen in Ammenkühe -> Geburt identischer Kälber."
+  },
+  {
+    "id": 30,
+    "cat": "Klonen",
+    "q": "Erläutere die Bedeutung gentechnisch erzeugter Klone in der Tierzucht:",
+    "a": "Schnelle Vermehrung wertvoller Merkmale (z.B. hohe Milchleistung), Erhalt seltener Rassen, viele identische Nachkommen."
+  },
+  {
+    "id": 31,
+    "cat": "Klonen",
+    "q": "Beurteile, ob eineiige Zwillinge Klone sind:",
+    "a": "Ja, sie sind natürliche Klone, da sie aus derselben befruchteten Eizelle durch zufällige Teilung entstehen und die gleiche DNA besitzen."
+  },
+  {
+    "id": 32,
+    "cat": "Gentechnik",
+    "q": "Nenne die Methode zur Herstellung von Antithrombin:",
+    "a": "Genfarming (Genphärming)."
+  },
+  {
+    "id": 33,
+    "cat": "Gentechnik",
+    "q": "Beschreibe die Herstellung von Medikamenten mithilfe des Genpharmings:",
+    "a": "Fremdgen wird in Eizelle eines Tieres eingebaut -> Tier produziert Wirkstoff in der Milch -> Isolierung und Reinigung des Medikaments aus der Milch."
+  },
+  {
+    "id": 34,
+    "cat": "Ethik",
+    "q": "Beschreibe das Vorgehen bei der Präimplantationsdiagnostik (PID):",
+    "a": "Untersuchung von im Labor gezeugten Embryonen auf Erbkrankheiten, bevor sie in die Gebärmutter eingesetzt werden."
+  },
+  {
+    "id": 35,
+    "cat": "Ethik",
+    "q": "Wann ist künstliche Befruchtung in DE strafbar?",
+    "a": "Befruchtung zu anderen Zwecken als Schwangerschaft, Erzeugung von mehr Embryonen als nötig, Klonen, Samen von Toten, Leihmutterschaft."
+  },
+  {
+    "id": 36,
+    "cat": "Chemie",
+    "q": "Erkläre den allgemeinen Aufbau der Atome:",
+    "a": "Atomkern aus Protonen (+) und Neutronen (neutral), sowie eine Hülle mit Elektronen (-) in Schalen."
+  },
+  {
+    "id": 37,
+    "cat": "Chemie",
+    "q": "Teilchenzahlen bei Calcium:",
+    "a": "Calcium (OZ 20, Masse 40): 20 Protonen, 20 Elektronen, 20 Neutronen."
+  },
+  {
+    "id": 38,
+    "cat": "Chemie",
+    "q": "Element in 3. Periode, IV. Hauptgruppe:",
+    "a": "3 besetzte Schalen, 4 Außenelektronen (Valenzelektronen). Schalenbesetzung: 2, 8, 4."
+  },
+  {
+    "id": 39,
+    "cat": "Chemie",
+    "q": "Warum sind Ionen der V.-VII. HG negativ geladen?",
+    "a": "Sie haben 5-7 Valenzelektronen. Aufnahme von e- für volle Schale (Oktettregel) ist energetisch günstiger als Abgabe. Mehr e- als p+ = negative Ladung."
+  },
+  {
+    "id": 40,
+    "cat": "Chemie",
+    "q": "Unterschied Kationen und Anionen:",
+    "a": "Kationen: Positiv geladen (Elektronen abgegeben). Anionen: Negativ geladen (Elektronen aufgenommen)."
+  },
+  {
+    "id": 41,
+    "cat": "Chemie",
+    "q": "Entstehung von Magnesiumchlorid (MgCl2):",
+    "a": "Mg gibt 2e- ab -> Mg2+. Zwei Cl-Atome nehmen je 1e- auf -> Cl-. Elektrostatische Anziehung bildet Ionengitter."
+  },
+  {
+    "id": 42,
+    "cat": "Chemie",
+    "q": "Warum Al 3 abgibt und O 2 aufnimmt:",
+    "a": "Al (III. HG) hat 3 Außenelektronen -> Abgabe für Edelgaskonfiguration. O (VI. HG) hat 6 -> Aufnahme von 2 für Edelgaskonfiguration."
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>NuT 10 Lern-App</title>
+    <style>
+        :root { --p: #1a2744; --s: #2ecc71; --e: #e74c3c; --bg: #f0f2f5; }
+        body { font-family: sans-serif; background: var(--bg); display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .container { width: 100%; max-width: 600px; text-align: center; }
+        .progress-bar { width: 100%; background: #ddd; height: 12px; border-radius: 6px; margin: 20px 0; overflow: hidden; }
+        #progress { height: 100%; background: var(--s); width: 0%; transition: 0.3s; }
+        .card { background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); min-height: 300px; display: flex; flex-direction: column; justify-content: center; padding: 30px; cursor: pointer; position: relative; }
+        .cat { position: absolute; top: 15px; left: 15px; font-size: 0.7em; color: gray; text-transform: uppercase; }
+        .answer { display: none; text-align: left; margin-top: 20px; border-top: 1px solid #eee; padding-top: 20px; color: #333; white-space: pre-line; }
+        .btns { margin-top: 20px; display: flex; gap: 10px; justify-content: center; }
+        button { padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        .btn-k { background: var(--s); color: white; }
+        .btn-u { background: var(--e); color: white; }
+        .btn-mode { background: var(--p); color: white; margin: 5px; }
+        #stats { margin-bottom: 10px; font-weight: bold; color: var(--p); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>NuT 10 Lern-App</h1>
+        <div class="btns">
+            <button class="btn-mode" onclick="setMode('all')">Alle Fragen</button>
+            <button class="btn-mode" onclick="setMode('repeat')">Wiederholung (Nicht gewusst)</button>
+        </div>
+        <div class="progress-bar"><div id="progress"></div></div>
+        <div id="stats">Lädt...</div>
+        <div class="card" onclick="flip()">
+            <div class="cat" id="cat"></div>
+            <h2 id="q">Lade Fragen...</h2>
+            <div class="answer" id="a"></div>
+        </div>
+        <div class="btns">
+            <button class="btn-u" onclick="mark(false)">✕ Nicht gewusst</button>
+            <button class="btn-k" onclick="mark(true)">✓ Gewusst!</button>
+        </div>
+        <button style="margin-top:40px; background:none; border:1px solid gray; color:gray; font-size:0.7em; cursor:pointer;" onclick="reset()">Fortschritt löschen</button>
+    </div>
+
+    <script>
+        let allData = [];
+        let currentList = [];
+        let index = 0;
+        let mode = 'all';
+        let known = JSON.parse(localStorage.getItem('known') || '[]');
+        let repeat = JSON.parse(localStorage.getItem('repeat') || '[]');
+
+        fetch('fragen.json')
+            .then(r => r.json())
+            .then(data => {
+                allData = data;
+                update();
+            })
+            .catch(err => {
+                document.getElementById('q').innerText = "Fehler beim Laden der JSON. Stelle sicher, dass 'fragen.json' im selben Ordner liegt.";
+            });
+
+        function update() {
+            if (mode === 'all') {
+                currentList = allData.filter(d => !known.includes(d.id));
+            } else {
+                currentList = allData.filter(d => repeat.includes(d.id));
+            }
+            
+            if (currentList.length === 0) {
+                document.getElementById('q').innerText = mode === 'all' ? "Super! Du hast alle Fragen gelernt." : "Keine Fragen in der Wiederholung.";
+                document.getElementById('a').innerText = "Wechsle den Modus oder setze den Fortschritt zurück.";
+                document.getElementById('cat').innerText = "FERTIG";
+            } else {
+                if (index >= currentList.length) index = 0;
+                const item = currentList[index];
+                document.getElementById('q').innerText = item.q;
+                document.getElementById('a').innerText = item.a;
+                document.getElementById('cat').innerText = item.cat;
+            }
+            document.getElementById('a').style.display = 'none';
+            
+            const pct = (known.length / allData.length) * 100;
+            document.getElementById('progress').style.width = pct + '%';
+            document.getElementById('stats').innerText = `Gewusst: ${known.length}/${allData.length} | Offen zur Wiederholung: ${repeat.length}`;
+        }
+
+        function flip() {
+            const a = document.getElementById('a');
+            a.style.display = (a.style.display === 'none' || a.style.display === '') ? 'block' : 'none';
+        }
+
+        function mark(isKnown) {
+            if (currentList.length === 0) return;
+            const id = currentList[index].id;
+            if (isKnown) {
+                if (!known.includes(id)) known.push(id);
+                repeat = repeat.filter(i => i !== id);
+            } else {
+                if (!repeat.includes(id)) repeat.push(id);
+            }
+            save();
+            if (isKnown) index; // Bleibt auf gleichem logischen Platz da die Liste schrumpft
+            else index++;
+            update();
+        }
+
+        function setMode(m) { mode = m; index = 0; update(); }
+        function save() {
+            localStorage.setItem('known', JSON.stringify([...new Set(known)]));
+            localStorage.setItem('repeat', JSON.stringify([...new Set(repeat)]));
+        }
+        function reset() { if(confirm('Möchtest du wirklich deinen gesamten Fortschritt löschen?')) { localStorage.clear(); location.reload(); } }
+    </script>
+</body>
+</html>
